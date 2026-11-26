@@ -88,11 +88,43 @@ section {
 }
 
 #cardapio {
-    font-size: 50px;
     margin: 20%;
 }
 
 #pedido {
-    font-size: 50px;
     margin: 20%;
+}
+
+body {
+    background-color: lightblue;
+}
+
+h2 {
+    font-size: 300%;
+}
+
+p {
+    font-size: 150%;
+}
+
+.rodape {
+    font-size: 100%;
+}
+
+.rodape2 {
+    font-size: 100%;
+}
+
+ol li {
+    font-size: 150%;
+}
+
+button {
+    height: 60px;
+
+}
+
+.botao {
+    height: 50px;
+    font-size: 100%;
 }
