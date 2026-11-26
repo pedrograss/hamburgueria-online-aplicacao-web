@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    margin: 10;
+    padding: 5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center; 
+}
+
+img{
+    display: flex;
+    width: 100px;
+    padding: 0%;
+    margin: 0 auto;
+    gap: 16%;
+    
+}
+.cabeçalho{
+    text-align: center;
+    background: lightcoral
+
+}
+#logo{
+    font-size: 50px;
+}
+.principal{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+
+}
+
+.navegação{
+    padding: 20px;
+    padding-top: 0%;    
+}
+
+footer{
+    text-align: center;
+    background-color: lightsalmon;
+    
+}
+
+#sobre{
+    font-size: 50px;
+}
+
+#cadastro{
+    font-size: 50px;
+}
+
+#cadarpio{
+    padding: 0 auto;
+}
+
+form{
+    max-width: 360px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    border:1px solid;
+    border-radius: 6px;
+    box-sizing: border-box;
+
+}
+.preços{
+    text-align: center;
+}
+
+#cardapio{
+    font-size: 50px;
+}
+
+#pedido{
+    font-size: 50px;
+}
+
