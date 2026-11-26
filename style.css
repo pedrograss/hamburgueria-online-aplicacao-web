@@ -1,88 +1,98 @@
-*{
+* {
     box-sizing: border-box;
     margin: 10;
     padding: 5;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 20px;
     text-decoration: none;
-    text-align: center; 
 }
 
-img{
+img {
     display: flex;
     width: 100px;
     padding: 0%;
     margin: 0 auto;
     gap: 16%;
-    
-}
-.cabeçalho{
-    text-align: center;
-    background: lightcoral
 
 }
-#logo{
+
+.cabeçalho {
+    text-align: center;
+    background: lightcoral
+}
+
+#logo {
     font-size: 50px;
 }
-.principal{
+
+.principal {
     max-width: 900px;
     margin: 0 auto;
     padding: 0 16px;
 
 }
 
-.navegação{
+.navegação {
     padding: 20px;
-    padding-top: 0%;    
+    padding-top: 0%;
+    text-align: center;
 }
 
-footer{
+footer {
     text-align: center;
     background-color: lightsalmon;
-    
+
 }
 
-#sobre{
+#sobre {
     font-size: 50px;
 }
 
-#cadastro{
+#cadastro {
     font-size: 50px;
 }
 
-#cadarpio{
+#cadarpio {
     padding: 0 auto;
 }
 
-form{
+form {
     max-width: 360px;
     text-align: center;
     border-radius: 12px;
 }
 
-label{
+label {
     display: block;
     font-weight: bold;
     margin-top: 12px;
 }
 
-input{
+input {
     width: 100%;
     padding: 8px;
-    border:1px solid;
+    border: 1px solid;
     border-radius: 6px;
     box-sizing: border-box;
 
 }
-.preços{
+
+.preços {
     text-align: center;
 }
 
-#cardapio{
-    font-size: 50px;
+section {
+    text-align: left;
+    padding: 0%;
+    margin: 0%;
 }
 
-#pedido{
+#cardapio {
     font-size: 50px;
+    margin: 20%;
 }
 
+#pedido {
+    font-size: 50px;
+    margin: 20%;
+}
