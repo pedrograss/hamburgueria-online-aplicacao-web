@@ -9,7 +9,7 @@
 
 img {
     display: flex;
-    width: 100px;
+    width: 200px;
     padding: 0%;
     margin: 0 auto;
     gap: 16%;
@@ -87,9 +87,7 @@ section {
     margin: 0%;
 }
 
-#cardapio {
-    margin: 20%;
-}
+
 
 #duvida {
     margin: 20%;
@@ -100,11 +98,11 @@ body {
 }
 
 h2 {
-    font-size: 300%;
+    font-size: 200%;
 }
 
 p {
-    font-size: 150%;
+    font-size: 130%;
 }
 
 .rodape {
@@ -127,4 +125,40 @@ button {
 .botao {
     height: 50px;
     font-size: 100%;
+}
+
+h3 {
+    font-size: 199%;
+}
+
+#cardapio {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+
+}
+
+#cardapio h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+
+.titulo2 {
+    margin-right: 100%;
+}
+
+.produtos {
+    display: grid;
+    gap: 25px;
+
+}
+
+.produto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
 }

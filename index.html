@@ -26,20 +26,60 @@
         </button>
     </nav>
     <main class="principal">
-        <section id="cardapio">
-            <h2>Cardapio</h2>
-            <p>Hambúrguer</p>
-            <label>Escolha seu hambúrguer: </label>
-            <select name="pedido" id="pedidos">
-                <option value="hamburguer classico">Hambúrguer Clássico</option>
-                <option value="hamburguer crocante">Hambúrguer Crocante</option>
-                <option value="hamburguer bacon supremo">Hambúrguer Bacon Supremo</option>
-                <option value="hamburguer especial">Hambúrguer Especial</option>
 
-            </select>
+        <section id="cardapio">
+            <h2 id="titulo2">Nosso Cardápio</h2>
+            <div class="produtos">
+                <div class="produto">
+                    <h3>Hambúrguer Clássico</h3>
+                    <p>Pão, carne, queijo, alface e tomate.</p>
+                    <p>R$ 15,00</p>
+
+                    <input type="radio" name="pedido" value="Hambúrguer Clássico">
+
+                    <label>Selecionar</label>
+                </div>
+
+                <div class="produto">
+
+                    <h3>Hambúrguer Crocante</h3>
+                    <p>Frango crocante e molho especial.</p>
+                    <p>R$ 18,00</p>
+
+                    <input type="radio" name="pedido" value="Hambúrguer Crocante">
+
+                    <label>Selecionar</label>
+
+                </div>
+
+                <div class="produto">
+
+                    <h3>Hambúrguer Bacon Supremo</h3>
+                    <p>Carne, queijo, bacon e carne.</p>
+                    <p>R$ 22,00</p>
+
+                    <input type="radio" name="pedido" value="Bacon Supremo">
+
+                    <label>Selecionar</label>
+
+                </div>
+                <div class="produto">
+
+                    <h3>Hambúrguer Especial</h3>
+                    <p>Costela, queijo, cebola e barbecue.</p>
+                    <p>R$ 25,00</p>
+
+                    <input type="radio" name="pedido" value="Bacon Supremo">
+
+                    <label>Selecionar</label>
+
+                </div>
+            </div>
+            <br>
             <button id="pedido">Finalizar pedido</button>
 
         </section>
+
         <section id="duvida">
             <h2>Como pedir</h2>
             <ol>
